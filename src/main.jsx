@@ -10,7 +10,7 @@ import { CartProvider } from './context/CartProvider.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter >
       <AuthProvider> 
         <CartProvider>
           <App/>

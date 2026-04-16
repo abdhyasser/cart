@@ -35,7 +35,7 @@ export default function Products() {
                    border border-gray-100
                    flex flex-col"
       >
-        {/* الصورة */}
+
         <div className="overflow-hidden">
           <img
             src={item.imageCover}
